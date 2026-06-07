@@ -1,0 +1,20 @@
+.category-stuff {
+  display: flexbox;
+  justify-content: center;
+  align-items: center;
+  border: 8 px black solid;
+}
+
+@media screen and (min-width: 441px) {
+  .category-stuff {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 650px) {
+  .category-stuff {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

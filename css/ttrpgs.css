@@ -1,0 +1,28 @@
+.dnd,
+.mta,
+.htr,
+.drgbn,
+.wta,
+.root,
+.vtm,
+.starwars {
+  display: flex;
+  justify-content: center;
+  align-content: flex-start;
+  background-color: turquoise;
+  flex-wrap: wrap;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  padding: 100px × 100.8px;
+}
+
+.dndpic,
+.mtapic,
+.htrpic,
+.drgbnpic,
+.wtapic,
+.rootpic,
+.vtmpic,
+.starwarspic {
+  width: 200px;
+}
